@@ -5,7 +5,7 @@ from PIL import Image
 
 @st.cache_resource
 def load_model():
-    return tf.keras.models.load_model("deepfake_cbam_model.h5")
+    return tf.keras.models.load_model("deepfake_cbam_model.h5", safe_mode=False)
 
 model = load_model()
 
